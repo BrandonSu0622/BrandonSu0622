@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**BrandonSu0622/BrandonSu0622** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Writing objects: 100% (10/10), 927.33 KiB | 30.91 MiB/s, done.
+Total 10 (delta 3), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/BrandonSu0622/homelab-repo
+   8fa0566..7e1fb1b  main -> main
+brandonsu@Brandons-MacBook-Air-4 homelab-repo % pbcopy < ~/Downloads/neofetch.svg
+brandonsu@Brandons-MacBook-Air-4 homelab-repo % grep -l "assets/neofetch.svg" ~/Downloads/README*.md   # prints the file that has the neofetch card
+/Users/brandonsu/Downloads/README.md
+brandonsu@Brandons-MacBook-Air-4 homelab-repo % pbcopy < ~/Downloads/README.md
+brandonsu@Brandons-MacBook-Air-4 homelab-repo %
